@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreter": "C:/Users/TRETEC/.virtualenvs/LittleLemon-INQ8kXbw/Scripts/python.exe",
+    "python.terminal.activateEnvironment": true,
+    "terminal.integrated.env.windows": {
+        "DJANGO_SETTINGS_MODULE": "littlelemon.settings",
+        "PYTHONPATH": "c:\\Users\\TRETEC\\Desktop\\Django project couresera\\littlelemon"
+    }
+}
